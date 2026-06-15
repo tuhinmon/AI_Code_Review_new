@@ -1,0 +1,28 @@
+/* Mobile (< 768px) */
+@media (max-width: 767px) {
+  .main-layout {
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .left-panel, .right-panel {
+    flex: none;
+    min-height: 50vh;
+  }
+
+  .editor-wrap {
+    height: 40vh;
+    min-height: 200px;
+  }
+
+  .nav-links { display: none; }
+  .nav-action-btn span:not(.btn-icon) { display: none; }
+
+  .score-grid { grid-template-columns: 1fr; }
+}
+
+/* Tablet (768px – 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .nav-links { gap: 1rem; }
+}
